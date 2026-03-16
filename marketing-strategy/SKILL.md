@@ -71,6 +71,9 @@ Build 8 blocks from research. Block structure: [references/strategy-blocks.md](r
 7. **Packaging + Content** — brand, tone, rubrics
 8. **Sales** — methodology (Challenger + SPIN), playbook
 9. **Unit Economics** — revenue decomposition, break-even, scaling plan
+10. **Jobs To Be Done** — functional/emotional/social jobs per persona, hiring/firing criteria, switching triggers
+11. **EST-model** — positioning on 6 axes (cheapest, unique, nearest, fastest, hottest, biggest)
+12. **Empathy Map** — thinks/feels, sees, hears, says/does, pains, gains per persona
 
 **Important:** Strategy decisions (pricing, positioning, segments) — always ask the human.
 
@@ -95,7 +98,7 @@ Create in Pencil using MCP tools.
 Generate single-file `strategy.html`. Template: [assets/strategy-template.html](assets/strategy-template.html).
 
 - Dark theme: bg #0B0F1A, text #C8D1E0, accent #00D2FF, font Inter
-- 12 sections: hero, audience, pains (cards), product+pricing, positioning, concept, UJM, CJM (horizontal scroll), sales funnels (per channel), channels, competitors, scaling
+- 15 sections: hero, audience, pains (cards), product+pricing, positioning, concept, UJM, CJM (horizontal scroll), sales funnels (per channel), channels, competitors, JTBD, EST-model, empathy map, scaling
 - Inline CSS, no external dependencies
 - Tags with colored backgrounds for priorities
 - `section-note` blocks for key concepts
