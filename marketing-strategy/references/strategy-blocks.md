@@ -85,7 +85,34 @@ Rows per stage:
 
 **Important:** B2B specifics — 2 decision-makers per deal, 3-5 month cycle, 7-15 touchpoints.
 
-## Block 6: Packaging + Content
+## Block 6: Sales Funnels
+
+**Separate funnel per channel.** Each funnel has 4 elements:
+
+| Element | Description |
+|---------|------------|
+| **Entry** | How the person first touches you (message, ad, event) |
+| **Body** | Series of touchpoints that warm them up |
+| **Converter** | Event that converts to sales process (audit, discovery, demo) |
+| **Exit** | Purchase decision (proposal, pilot, contract) |
+
+**Table format: channels × 4 elements**
+
+For each active channel, define the full funnel. Typical channels:
+- Cold outreach (email/TG) — short touch sequence (3 touches max)
+- Paid ads (search/social) → landing → application → qualification → audit/mediaplan
+- Content channel (TG/blog) → subscribe → lead magnet → bot nurture sequence → offer
+- Events (conferences) → networking → follow-up → discovery
+- Warm referrals → discovery → proposal (shortest funnel)
+- Cold calling (database) → qualification → discovery
+
+**Key questions to ask the human:**
+- How many touchpoints before conversion? (B2B typically 7-15)
+- What's the converter? (Audit? Free consultation? Demo? Trial?)
+- What happens if they don't respond? (Fallback to another channel?)
+- What's in the nurture sequence? (Cases, benchmarks, personal message?)
+
+## Block 7: Packaging + Content (renumbered from 6)
 
 - Brand positioning (persona, tone, visual direction)
 - Content rubrics tied to CJM stages
